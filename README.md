@@ -1,47 +1,19 @@
 # Palash Tiwari
 
-**Digital twins · Physical AI · Physics-based AI · BCI · AI automation**
+I'm Palash, based in the UAE. My work connects technology, project delivery and operations, with experience across AI infrastructure, healthcare and human performance.
 
-I connect technology, commercial decisions and project delivery. My background spans AI infrastructure, operations, healthcare and human performance, with work across India, the United States and international markets. I am based in the UAE.
+I have developed work involving digital twins, physical AI, physics-based AI and brain–computer interfaces (BCI). Details of that work remain confidential under NDA. These areas bring together my technology work and my background in physical environments, service delivery and people.
 
-I have developed work involving digital twins, brain–computer interfaces (BCI), physical AI and physics-based AI. Project details remain confidential under NDA.
+## What I work with
 
-## Technology focus
+ArchiCAD and Unreal Engine are part of my digital twin and 3D toolkit. For AI and connected-app workflows, I use Claude Code, OpenAI Codex, n8n, Hermes, Ollama, UTM and MCP, alongside LLM API integration and AI agents. Jira, Microsoft Project and Smartsheet support my delivery work.
 
-- **Digital twins and 3D:** connecting physical environments with digital representations, with ArchiCAD and Unreal Engine in my toolkit.
-- **Physical and physics-based AI:** development at the intersection of AI, simulation and physical systems.
-- **BCI and human performance:** an interest in how technology can connect with the people using a system, informed by my clinical and human-performance background.
-- **AI automation:** LLM API integration, AI agents and connected-app workflows.
+My ecosystem interests include NVIDIA Omniverse, Isaac Sim and PhysicsNeMo, as well as Synopsys/Ansys Twin Builder and TwinAI. This is an ecosystem focus; it does not imply hands-on experience with every platform.
 
-## Tools I use
+## The experience behind it
 
-| Area | Tools |
-|---|---|
-| Digital twin and 3D | ArchiCAD, Unreal Engine |
-| AI and connected workflows | Claude Code, OpenAI Codex, n8n, Hermes, Ollama, UTM, MCP |
-| Delivery | Jira, Microsoft Project, Smartsheet |
+At Curnish Technologies, I delivered an AI GPU data center through commissioning and handover and shaped its product portfolio, pricing and go-to-market framework. My earlier work includes clinic expansion and operations strategy at JSW's Inspire Institute, multidisciplinary coordination at the Army Sports Institute, and academy operations in the United States.
 
-## Ecosystem areas of interest
+I hold an Executive Post Graduate Diploma in Sports Management from IIM Rohtak and a Bachelor of Science in Athletic Training from Nicholls State University. I received the Indian Army Chief of Army Staff Commendation in 2022.
 
-**NVIDIA:** Omniverse, Isaac Sim, Isaac Lab, Cosmos, PhysicsNeMo, PhysX, Warp and OpenUSD.
-
-**Synopsys / Ansys:** Twin Builder, TwinAI, CoSim, optiSLang and ModelCenter.
-
-These describe my ecosystem focus rather than a claim of hands-on proficiency with every platform.
-
-## Delivery background
-
-- Delivered an AI GPU data center at Curnish Technologies through commissioning and handover, and defined its product portfolio, pricing and go-to-market framework.
-- Led work across clinic revenue, center expansion, partnerships and GCC operations strategy at JSW's Inspire Institute.
-- Coordinated multidisciplinary teams, facility development, procurement and service performance at the Army Sports Institute in a contractual role.
-- Managed academy operations in the United States and developed a proposed facility's business case through design and approvals.
-
-## Education and recognition
-
-- Executive Post Graduate Diploma in Sports Management — Indian Institute of Management Rohtak.
-- Bachelor of Science in Athletic Training — Nicholls State University, USA.
-- Chief of Army Staff Commendation, Indian Army — 2022.
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/palash-tiwari-b2407b27/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/palash-tiwari-b2407b27/)
